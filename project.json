@@ -1,0 +1,28 @@
+{
+  "overview": "Premium animated single-page website for Eterve Technologies — a technology/software company. Features 12 fully animated sections with glassmorphism design, custom cursor, loading screen, scroll animations, and a futuristic SaaS aesthetic using Framer Motion.",
+  "features": [
+    "Animated hero with typing text and floating elements",
+    "Custom cursor with ring and dot effects",
+    "3-second branded loading screen",
+    "Scroll progress bar",
+    "12 animated sections: Hero, About, Services, Technologies, Portfolio, Why Choose Us, Testimonials, Process, FAQ, Contact, Footer",
+    "Infinite tech stack carousel",
+    "Portfolio grid with filter tabs",
+    "Glassmorphism testimonial carousel",
+    "Animated statistics counters",
+    "Dark mode toggle",
+    "Fully responsive design"
+  ],
+  "category": "showcase",
+  "tags": [
+    "react",
+    "framer-motion",
+    "glassmorphism",
+    "saas",
+    "portfolio",
+    "animations",
+    "tailwind",
+    "dark-theme"
+  ],
+  "last_updated": "2026-05-15T05:38:18.350Z"
+}
